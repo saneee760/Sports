@@ -1,0 +1,6 @@
+{
+  "name": "Sports Academy & AI Matcher",
+  "description": "An engaging sports education explorer showcasing 50 sports with dynamic AI personalized recommendations, custom workout planners, and interactive quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
